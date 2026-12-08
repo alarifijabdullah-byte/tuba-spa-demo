@@ -1,6 +1,6 @@
 (() => {
   'use strict';
-  const CFG = {"mark": ["Tuba"], "a": "macro", "b": "portrait", "f1": "#eef1e8", "f2": "#17241e", "win": "circle", "mirror": false, "org": [0.495, 0.43], "crop": {"a": {"x": 0, "w": 1}, "b": {"x": 0, "w": 1}}, "film": {"d": {"start": {"ax": 0.48, "ay": 0.45, "az": 1.05, "asx": 0.5, "asy": 0.5, "bx": 0.5, "by": 0.5, "bz": 1.15, "bsx": 0.5, "bsy": 0.5, "wx": 0.5, "wy": 0.5, "ww": 1, "wh": 1, "wr": 0, "dim": 0.5, "af": 0, "bf": 0, "rev": 0, "fx": 0, "fm": 0}, "keys": [[0, 20, {"ay": 0.39, "az": 2.1, "asy": 0.45, "dim": 0.25, "ax": 0.495}], [6, 18, {"fx": 1}, "none"], [18, 30, {"rev": 1}, "power1.inOut"], [20, 26, {"az": 1.5}], [48, 10, {"bx": 0.62, "by": 0.78, "bz": 1.8, "dim": 0.1}], [60, 26, {"wy": 0.36, "ww": 0.5, "wh": 0.46, "wr": 1, "bx": 0.6, "by": 0.75, "bz": 1.5, "bsy": 0.36, "dim": 0}]], "fitEnd": true, "text": {"mark": [2, 18], "meta": 4, "end": 84}, "markTo": {"scale": 1.5, "y": -40, "x": 0}}, "p": {"start": {"ax": 0.48, "ay": 0.5, "az": 1.0, "asx": 0.5, "asy": 0.5, "bx": 0.5, "by": 0.5, "bz": 1.0, "bsx": 0.5, "bsy": 0.5, "wx": 0.5, "wy": 0.5, "ww": 1, "wh": 1, "wr": 0, "dim": 0.66, "af": 0, "bf": 0, "rev": 0, "fx": 0, "fm": 0}, "keys": [[0, 20, {"ay": 0.44, "az": 1.8, "asy": 0.42, "dim": 0.3, "ax": 0.495}], [6, 18, {"fx": 1}, "none"], [18, 30, {"rev": 1}, "power1.inOut"], [20, 26, {"az": 1.3}], [48, 10, {"bx": 0.56, "by": 0.68, "bz": 1.6, "dim": 0.1}], [60, 26, {"wy": 0.34, "ww": 0.74, "wh": 0.46, "wr": 1, "bx": 0.54, "by": 0.65, "bz": 1.3, "bsy": 0.34, "dim": 0}]], "fitEnd": true, "text": {"mark": [2, 18], "meta": 4, "end": 84}, "markTo": {"scale": 1.3, "y": -60, "x": 0}}}, "enter": {"from": 46, "blur": 7, "dur": 1.7, "ease": "sine.out", "stag": 0.28, "sheen": 2.6, "sheenEase": "sine.inOut", "track": ".2em", "ripple": 20}, "simg": ["portrait", "portrait", "macro"], "ui": {"services": ["الخدمات", "Services"], "gallery": ["المعرض", "Gallery"], "booking": ["الحجز", "Booking"], "visit": ["الموقع", "Location"], "book": ["احجزي", "Book"], "choose": ["الخدمات", "Services"], "discover": ["اختاري خدمتكِ", "Choose a service"], "step": ["اختاري هذه الخدمة", "Choose this service"], "pick": ["الخدمة", "Service"], "maps": ["الاتجاهات على خرائط Google", "Directions on Google Maps"], "ig": ["انستقرام", "Instagram"], "rights": ["© 2026 فيجل ستوديو. التصميم والكود ملك لفيجل، ولا يُنسخان أو يُستخدمان دون اتفاق مكتوب.", "© 2026 Vigil Studio. Design and code belong to Vigil and may not be copied or used without a written agreement."], "demo": ["تصوّر مستقل من فيجل وليس الموقع الرسمي. الصور مولّدة.", "Independent concept by Vigil, not the official site. Images are generated."], "top": ["إلى الأعلى", "Back to top"], "skip": ["تجاوز إلى الخدمات", "Skip to services"]}, "orgT": [0.495, 0.48], "markAr": ["توبا"], "open": {"z": 1.05, "d": 0.2, "dur": 2.7, "ease": "sine.out"}, "mo": {"e": "sine.out", "d": 1.6, "st": 0.16}, "gal": ["circle(0% at 50% 50%)", "circle(75% at 50% 50%)", null, 1.7, "sine.inOut"], "thw": ["circle(0% at 50% 50%)", "circle(75% at 50% 50%)"], "sth": [["portrait-tall", "56% 68%", 1.0], ["macro-tall", "48% 50%", 1.18], ["portrait-tall", "56% 68%", 1.6]]};
+  const CFG = {"mark": ["Tuba"], "a": "macro", "b": "portrait", "f1": "#eef1e8", "f2": "#17241e", "win": "circle", "mirror": false, "org": [0.495, 0.43], "crop": {"a": {"x": 0, "w": 1}, "b": {"x": 0, "w": 1}}, "film": {"d": {"start": {"ax": 0.48, "ay": 0.45, "az": 1.05, "asx": 0.5, "asy": 0.5, "bx": 0.5, "by": 0.5, "bz": 1.15, "bsx": 0.5, "bsy": 0.5, "wx": 0.5, "wy": 0.5, "ww": 1, "wh": 1, "wr": 0, "dim": 0.5, "af": 0, "bf": 0, "rev": 0, "fx": 0, "fm": 0}, "keys": [[0, 20, {"ay": 0.39, "az": 2.1, "asy": 0.45, "dim": 0.25, "ax": 0.495}], [6, 18, {"fx": 1}, "none"], [18, 30, {"rev": 1}, "power1.inOut"], [20, 26, {"az": 1.5}], [48, 10, {"bx": 0.62, "by": 0.78, "bz": 1.8, "dim": 0.1}], [60, 26, {"wy": 0.36, "ww": 0.5, "wh": 0.46, "wr": 1, "bx": 0.6, "by": 0.75, "bz": 1.5, "bsy": 0.36, "dim": 0}]], "fitEnd": true, "text": {"mark": [2, 18], "meta": 4, "end": 84}, "markTo": {"scale": 1.5, "y": -40, "x": 0}}, "p": {"start": {"ax": 0.48, "ay": 0.5, "az": 1.0, "asx": 0.5, "asy": 0.5, "bx": 0.5, "by": 0.5, "bz": 1.0, "bsx": 0.5, "bsy": 0.5, "wx": 0.5, "wy": 0.5, "ww": 1, "wh": 1, "wr": 0, "dim": 0.66, "af": 0, "bf": 0, "rev": 0, "fx": 0, "fm": 0}, "keys": [[0, 20, {"ay": 0.44, "az": 1.8, "asy": 0.42, "dim": 0.3, "ax": 0.495}], [6, 18, {"fx": 1}, "none"], [18, 30, {"rev": 1}, "power1.inOut"], [20, 26, {"az": 1.3}], [48, 10, {"bx": 0.56, "by": 0.68, "bz": 1.6, "dim": 0.1}], [60, 26, {"wy": 0.34, "ww": 0.74, "wh": 0.46, "wr": 1, "bx": 0.54, "by": 0.65, "bz": 1.3, "bsy": 0.34, "dim": 0}]], "fitEnd": true, "text": {"mark": [2, 18], "meta": 4, "end": 84}, "markTo": {"scale": 1.3, "y": -60, "x": 0}}}, "enter": {"from": 46, "blur": 7, "dur": 1.7, "ease": "sine.out", "stag": 0.28, "sheen": 2.6, "sheenEase": "sine.inOut", "track": ".2em", "ripple": 20}, "simg": ["portrait", "portrait", "macro"], "ui": {"services": ["الخدمات", "Services"], "booking": ["الحجز", "Booking"], "visit": ["الموقع", "Location"], "book": ["احجزي", "Book"], "choose": ["الخدمات", "Services"], "discover": ["اختاري خدمتكِ", "Choose a service"], "step": ["اختاري هذه الخدمة", "Choose this service"], "pick": ["الخدمة", "Service"], "hbk": ["احجزي", "Book"], "call": ["اتصلي", "Call"], "dur": ["المدة", "Duration"], "maps": ["الاتجاهات على خرائط Google", "Directions on Google Maps"], "ig": ["انستقرام", "Instagram"], "rights": ["© 2026 فيجل ستوديو. التصميم والكود ملك لفيجل، ولا يُنسخان أو يُستخدمان دون اتفاق مكتوب.", "© 2026 Vigil Studio. Design and code belong to Vigil and may not be copied or used without a written agreement."], "demo": ["معاينة مستقلة من فيجل، وليست الموقع الرسمي. الصور تصوّرية.", "An independent preview by Vigil, not the official site. Images are illustrative."], "top": ["إلى الأعلى", "Back to top"], "skip": ["تجاوز إلى الخدمات", "Skip to services"]}, "orgT": [0.495, 0.48], "markAr": ["توبا"], "open": {"z": 1.05, "d": 0.2, "dur": 2.7, "ease": "sine.out"}, "mo": {"e": "sine.out", "d": 1.6, "st": 0.16}, "gal": ["circle(0% at 50% 50%)", "circle(75% at 50% 50%)", null, 1.7, "sine.inOut"], "thw": ["circle(0% at 50% 50%)", "circle(75% at 50% 50%)"], "sth": [["portrait-tall", "56% 68%", 1.0], ["macro-tall", "48% 50%", 1.18], ["portrait-tall", "56% 68%", 1.6]]};
   const FX = `vec3 scene(vec2 p,float asp){
  float live=step(.0001,rev)*(1.-smoothstep(.93,1.,rev));
  vec2 q=(p-org)*vec2(asp,1./.55);float d=length(q),th=atan(q.y,q.x);vec2 n2=q/(d+1e-4),dir=n2*vec2(1./asp,.55);
@@ -60,8 +60,8 @@ vec3 opening(vec3 c,vec2 p,float asp){
     data.services.forEach((s, i) => {
       const d = el('details', 'row'); d.dataset.i = i;
       const sum = el('summary'), nm = el('span', 'nm'), mk = el('span', 'm'); mk.append(el('span', 'i', s[L()])); nm.append(mk); sum.append(nm, el('span', 'ic'));
-      const more = el('div', 'more'), th = el('span', 'thw'), ti = new Image(); ti.alt = ''; ti.loading = 'lazy'; ti.width = 768; ti.height = 1152; const sth = CFG.sth[i]; ti.src = 'assets/' + sth[0] + '.webp'; ti.style.objectPosition = sth[1]; ti.style.setProperty('--z', sth[2]); th.append(ti); more.append(th, el('p', '', s[2 + L()]));
-      const a = el('a', 'step', t('step')); a.href = '#booking'; a.addEventListener('click', () => choose(i)); more.append(a);
+      const more = el('div', 'more'); more.id = 'sv' + i; sum.setAttribute('aria-controls', more.id); sum.setAttribute('aria-expanded', 'false'); if (s[2 + L()]) more.append(el('p', 'ds', s[2 + L()])); if (s[4 + L()]) { const du = el('p', 'du'); du.append(el('span', 'dk', t('dur')), el('span', 'dv', s[4 + L()])); more.append(du); }
+      const a = el('a', 'step'); a.append(el('span', '', t('step')), el('i', 'sx')); a.lastChild.setAttribute('aria-hidden', 'true'); a.href = '#booking'; a.addEventListener('click', () => choose(i)); more.append(a);
       d.append(sum, more); list.append(d);
     });
     // booking chips
@@ -69,6 +69,7 @@ vec3 opening(vec3 c,vec2 p,float asp){
     data.services.forEach((s, i) => { const b = el('button', 'chip', s[L()]); b.type = 'button'; b.setAttribute('aria-pressed', i === chosen); b.addEventListener('click', () => choose(i === chosen ? -1 : i)); chips.append(b); });
     $$('.g img').forEach(im => { im.alt = data[im.dataset.k][L()]; });
     $('#reserve').href = data.booking; if (/^tel:/.test(data.booking)) $('#reserve').removeAttribute('target'); $('#ig').href = data.instagram;
+    const hb = $('#hbk'); if (hb) { const tel = /^tel:/.test(data.booking); hb.href = data.booking; $('span', hb).textContent = t(tel ? 'call' : 'hbk'); hb.setAttribute('aria-label', data.how[L()]); if (tel) hb.removeAttribute('target'); }
     const mp = $('#map'); if (data.maps) mp.href = data.maps; else mp.hidden = true;
     choose(chosen);
   }
@@ -189,7 +190,7 @@ c=mix(c,mix(f1,f2,fm),smoothstep(-.8,.8,sdRB(fc-box.xy,box.zw,rr)));c*=1.-dk;o=v
   function build() {
     if (tl) { tl.scrollTrigger && tl.scrollTrigger.kill(); tl.kill(); }
     ScrollTrigger.getAll().forEach(s => s.kill());
-    gsap.set($$('.mark,.mark .m,.duo,.meta,.end,.i,.wd,.g .w,.g img,.g figcaption,.row,.rise,.ic,.hd .label,.addr,header .logo,.bk-bg,.bk-bg img,.chip,#reserve,#reserve > *,#leave,.lk', document), { clearProps: 'all' });
+    gsap.set($$('.mark,.mark .m,.duo,.meta,.end,.i,.wd,.row,.rise,.ic,.hd .label,.addr,header .logo,.bk-bg,.chip,#reserve,#reserve > *,#leave,#chosen,.lk,.more,.more > *,.nm .i', document), { clearProps: 'all' });
     const c = CFG.film[portrait() ? 'p' : 'd'];
     Object.assign(S, c.start);
     // where type sits under the picture, the picture window is measured from the type so the two never touch
@@ -244,33 +245,24 @@ c=mix(c,mix(f1,f2,fm),smoothstep(-.8,.8,sdRB(fc-box.xy,box.zw,rr)));c*=1.-dk;o=v
     const M = CFG.mo;
     const st = { trigger: '#list', start: 'top 84%' }, rin = () => $$('.row').forEach((r, i) => setTimeout(() => r.classList.add('in'), i * 110));
     ScrollTrigger.create({ ...st, onEnter: rin, onRefresh: x => { if (x.progress > 0) rin(); } });
-    gsap.from($$('.nm .i'), { yPercent: 112, duration: M.d, ease: M.e, stagger: M.st, scrollTrigger: st }); ScrollTrigger.create({ ...st, onEnter: () => $('#services').classList.add('on') });
-    gsap.from($$('.row .ic'), { opacity: 0, scale: .6, duration: .8, ease: 'power2.out', stagger: .11, delay: .3, scrollTrigger: st });
+    gsap.fromTo($$('.nm .i'), { yPercent: 112 }, { yPercent: 0, duration: M.d, ease: M.e, stagger: M.st, clearProps: 'transform', scrollTrigger: st }); ScrollTrigger.create({ ...st, onEnter: () => $('#services').classList.add('on') });
+    gsap.fromTo($$('.row .ic'), { autoAlpha: 0, scale: .6 }, { autoAlpha: 1, scale: 1, duration: .8, ease: 'power2.out', stagger: .11, delay: .3, clearProps: 'transform', scrollTrigger: st });
     $$('.hd').forEach(h => {
       const ht = { trigger: h, start: 'top 86%' };
-      gsap.from($$('.label,.addr', h), { opacity: 0, y: 14, duration: .9, ease: 'power2.out', scrollTrigger: ht });
-      gsap.from(lines($('h2', h)), { yPercent: 112, duration: M.d, ease: M.e, stagger: M.st, scrollTrigger: ht }); ScrollTrigger.create({ ...ht, onEnter: () => h.classList.add('on') });
+      gsap.fromTo($$('.label,.addr', h), { autoAlpha: 0, y: 14 }, { autoAlpha: 1, y: 0, duration: .9, ease: 'power2.out', clearProps: 'transform', scrollTrigger: ht });
+      gsap.fromTo(lines($('h2', h)), { yPercent: 112 }, { yPercent: 0, duration: M.d, ease: M.e, stagger: M.st, clearProps: 'transform', scrollTrigger: ht }); ScrollTrigger.create({ ...ht, onEnter: () => h.classList.add('on') });
     });
-    $$('.rise').filter(e => !e.closest('#booking,#visit')).forEach(e => gsap.from(e, { opacity: 0, y: 30, duration: 1.1, ease: M.e, scrollTrigger: { trigger: e, start: 'top 88%' } }));
-    // the booking panel closes the page: backdrop, title lines, the choice of service, then the button draws itself
-    const bk = { trigger: '#booking', start: 'top 72%' }, tb = gsap.timeline({ scrollTrigger: bk, defaults: { ease: M.e } });
-    tb.fromTo('.bk-bg', { autoAlpha: 0 }, { autoAlpha: 1, duration: 1.6, ease: 'sine.out' }, 0)
-      .fromTo('.bk-bg img', { scale: 1.25 }, { scale: 1.08, duration: 2.4, ease: 'power2.out', clearProps: 'transform' }, 0)
-      .from($$('#booking .rise > .label, #chips .chip'), { y: 18, autoAlpha: 0, duration: .7, stagger: .07 }, .55)
-      .fromTo('#reserve', { clipPath: 'inset(0% 50% 0% 50% round 60px)' }, { clipPath: 'inset(0% 0% 0% 0% round 60px)', duration: .9, ease: 'expo.inOut', clearProps: 'clipPath' }, '>-.1')
-      .from($$('#reserve > *'), { y: 14, autoAlpha: 0, duration: .6, stagger: .08 }, '>-.45')
-      .from('#leave', { autoAlpha: 0, duration: .8 }, '>-.2');
-    gsap.from($$('#visit .lk'), { y: 20, autoAlpha: 0, duration: .8, ease: M.e, stagger: .1, scrollTrigger: { trigger: '#visit', start: 'top 80%' } });
+    $$('.rise').filter(e => !e.closest('#booking,#visit')).forEach(e => gsap.fromTo(e, { autoAlpha: 0, y: 30 }, { autoAlpha: 1, y: 0, duration: 1.1, ease: M.e, clearProps: 'transform', scrollTrigger: { trigger: e, start: 'top 88%' } }));
+    // the booking panel closes the page: the brand light opens, the choice of service, then the button draws itself
+    const bk = { trigger: '#booking', start: 'top 78%' }, tb = gsap.timeline({ scrollTrigger: bk, defaults: { ease: M.e } });
+    tb.fromTo('.bk-bg', { autoAlpha: 0, scale: 1.06 }, { autoAlpha: 1, scale: 1, duration: 1.6, ease: 'sine.out', clearProps: 'transform' }, 0)
+      .fromTo($$('#booking .rise > .label, #chips .chip'), { y: 18, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: .6, stagger: .06, clearProps: 'transform' }, .2)
+      .fromTo('#reserve', { clipPath: 'inset(0% 50% 0% 50% round 60px)' }, { clipPath: 'inset(0% 0% 0% 0% round 60px)', duration: .8, ease: 'expo.inOut', clearProps: 'clipPath' }, '>-.15')
+      .fromTo($$('#reserve > *'), { y: 14, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: .55, ease: 'power3.out', stagger: .08, clearProps: 'transform' }, '>-.45')
+      .fromTo('#leave', { autoAlpha: 0 }, { autoAlpha: 1, duration: .7 }, '>-.2');
+    gsap.fromTo($$('#visit .lk'), { y: 20, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: .8, ease: M.e, stagger: .1, clearProps: 'transform', scrollTrigger: { trigger: '#visit', start: 'top 85%' } });
 
-    $$('.g').forEach((g, n) => {
-      const w = $('.w', g), im = $('img', g), cap = $('figcaption', g), G = CFG.gal, rt = document.dir === 'rtl';
-      const from = rt && G[2] ? G[2] : G[0];
-      const tg = gsap.timeline({ scrollTrigger: { trigger: g, start: 'top 86%' }, delay: n * .18 });
-      tg.fromTo(w, { clipPath: from }, { clipPath: G[1], duration: G[3], ease: G[4], clearProps: 'clipPath' })
-        .fromTo(im, { scale: 1.32 }, { scale: 1.12, duration: G[3] + .5, ease: 'power3.out' }, 0);
-      if (cap) tg.from(cap, { y: 12, autoAlpha: 0, duration: .8, ease: 'power3.out' }, G[3] * .6);
-      gsap.fromTo(w, { yPercent: n ? 4 : -2 }, { yPercent: n ? -4 : 2, ease: 'none', scrollTrigger: { trigger: g, start: 'top bottom', end: 'bottom top', scrub: true } });
-    });
+
     ScrollTrigger.refresh(); draw();
   }
   // a heading is cut into its rendered lines (whole words, never letters) so each line can rise through its own mask
@@ -333,22 +325,19 @@ c=mix(c,mix(f1,f2,fm),smoothstep(-.8,.8,sdRB(fc-box.xy,box.zw,rr)));c*=1.-dk;o=v
     addEventListener('scroll', run, { passive: true }); addEventListener('resize', run); run();
   }
 
-  // services open and close with a measured height, the picture uncovered in the brand's own shape, then the text
+  // services open and close with a measured height; a rule draws across, then the text and the button rise in turn
   function acc() {
-    const SH = CFG.thw;
-    const shut = d => { const m = $('.more', d); gsap.killTweensOf(m); gsap.to(m, { height: 0, duration: .55, ease: 'power3.inOut', onComplete: () => { d.open = false; gsap.set(m, { clearProps: 'height' }); } }); d.classList.remove('op'); };
-    $$('.row').forEach(d => {
-      $('summary', d).addEventListener('click', e => {
+    const shut = d => { const m = $('.more', d); gsap.killTweensOf(m); gsap.killTweensOf($$('.more > *', d)); gsap.to(m, { height: 0, duration: .5, ease: 'power3.inOut', onComplete: () => { d.open = false; gsap.set(m, { clearProps: 'height' }); gsap.set($$('.more > *', d), { clearProps: 'all' }); } }); d.classList.remove('op'); $('summary', d).setAttribute('aria-expanded', 'false'); };
+    $('#list').addEventListener('click', e => {
+        const sm = e.target.closest('summary'); if (!sm) return; const d = sm.parentElement;
         if (still) return; e.preventDefault();
         if (d.open && d.classList.contains('op')) return shut(d);
         $$('.row').forEach(o => { if (o !== d && o.open) shut(o); });
-        d.open = true; d.classList.add('op'); const m = $('.more', d); gsap.killTweensOf(m);
-        gsap.fromTo(m, { height: 0 }, { height: 'auto', duration: .8, ease: 'power3.inOut', onComplete: () => gsap.set(m, { clearProps: 'height' }) });
-        gsap.fromTo($('.thw', d), { clipPath: SH[0] }, { clipPath: SH[1], duration: 1.05, ease: 'expo.out', delay: .12, clearProps: 'clipPath' });
-        const ti = $('.thw img', d), z = +ti.style.getPropertyValue('--z') || 1; gsap.fromTo(ti, { scale: z * 1.22 }, { scale: z, duration: 1.4, ease: 'power3.out', delay: .12, clearProps: 'transform' });
-        gsap.fromTo($$('.more > p,.more > .step', d), { y: 22, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: .8, ease: 'power3.out', stagger: .09, delay: .28, clearProps: 'all' });
-      });
+        d.open = true; d.classList.add('op'); sm.setAttribute('aria-expanded', 'true'); const m = $('.more', d); gsap.killTweensOf(m);
+        gsap.fromTo(m, { height: 0 }, { height: 'auto', duration: .7, ease: 'power3.inOut', onComplete: () => gsap.set(m, { clearProps: 'height' }) });
+        gsap.fromTo($$('.more > *', d), { y: 16, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: .6, ease: 'power3.out', stagger: .07, delay: .18, clearProps: 'all' });
     });
+    $('#list').addEventListener('toggle', e => { const d = e.target; if (d.classList && d.classList.contains('row')) $('summary', d).setAttribute('aria-expanded', d.open ? 'true' : 'false'); }, true);
   }
 
   /* ---------- start ---------- */
